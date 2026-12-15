@@ -1,12 +1,13 @@
 # Lobby Display — install guide
 
 A slideshow for a shul or kollel lobby TV: zmanim, davening times, pictures, videos and
-Canva designs. Runs on any Windows 10 or 11 laptop connected to the TV. No account, no
+Canva designs. Runs on a Windows 10 or 11 laptop, or a Mac, connected to the TV. No account, no
 server, no monthly fee. It updates itself.
 
 ## What you need
 
-- A Windows 10 or 11 laptop or mini PC (an older one is fine).
+- A Windows 10 or 11 laptop or mini PC (an older one is fine), or a Mac with macOS 12 or newer
+  (Intel or Apple chip).
 - A TV with HDMI, and a cable (or a DisplayPort-to-HDMI adapter).
 - Internet for the first setup. After that it keeps playing without internet; it only needs
   it for weather, Google Sheet changes, Canva changes and updates.
@@ -20,6 +21,18 @@ server, no monthly fee. It updates itself.
    signed with a paid certificate. Click **More info → Run anyway**.
 3. Click through the installer. The app opens with a short **setup wizard**: your
    organisation's name, ZIP code (for zmanim and weather), and colors.
+
+## Install on a Mac
+
+1. On the **Releases** page download the newest `LobbyDisplay_…_mac.dmg` and open it.
+2. Drag **Portland Kollel Lobby Display** onto **Applications**, then open it from Applications.
+3. The Mac says it can't check the app (it isn't registered with Apple). Click **Done** — not
+   *Move to Trash*. Then open **System Settings → Privacy & Security**, scroll down, and click
+   **Open Anyway** next to the app's name. This is needed only once.
+
+On a Mac the TV setup is the same, with these differences: use System Settings → Displays and
+choose **Extended** (not Mirror) for the TV; the start-up checkbox is **Open at login**; and the
+Mac keeps the screen awake by itself while the slideshow is showing.
 
 ## Set up the TV
 
