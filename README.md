@@ -1,8 +1,26 @@
 # Lobby Display — install guide
 
-A slideshow for a shul or kollel lobby TV: zmanim, davening times, pictures, videos and
-Canva designs. Runs on a Windows 10 or 11 laptop, or a Mac, connected to the TV. No account, no
-server, no monthly fee. It updates itself.
+A slideshow for the lobby TV of a kollel, shul, school or any mosod: zmanim, davening times,
+pictures, videos and Canva designs. Runs on a Windows 10 or 11 laptop, or a Mac, connected to
+the TV. No account, no server, no monthly fee. It updates itself.
+
+## Before you install: please read
+
+Lobby Display is free software made for the lobbies of kollels, shuls, schools and any mosod.
+It hasn't been through a professional security review, so please run it on a computer that
+does nothing else:
+
+- **Use a spare computer.** An old laptop or mini PC is perfect. Don't use one with personal
+  files, email, banking or saved passwords. It should be a computer you could erase and set up
+  again if you ever had to.
+- **Put it on a guest network.** Most routers have a guest Wi-Fi that keeps each device separate
+  from your office or home computers. Use that instead of your main network.
+- **Keep the computer's own updates on.**
+
+These are precautions: the same advice you'd follow for any screen or smart device in a public
+space. The app is provided as is, without any warranty. By installing it you agree to use it at
+your own risk, and that the Portland Kollel and the people who made it are not responsible for
+any loss or damage. The app asks you to confirm this the first time it opens.
 
 ## What you need
 
@@ -57,9 +75,28 @@ From then on, turning the laptop on is enough.
   column for a slide that should show only on certain days (a sponsorship, a yahrzeit).
 - **Look**: Appearance page — ready-made themes or your own colors, a background picture,
   fonts and text size. Settings page — your logo and website.
-- **Canva**: optional. Export your design as MP4 and add it as a video, or connect Canva on
-  the Canva page so it updates by itself (needs your own free Canva developer app — its
-  Client ID and Secret go on the Canva page).
+- **Canva**: optional. The easy way: in Canva click Share → Download → MP4, then on the app's
+  Canva page click **Import / Replace MP4 File**. No developer account needed. Import a new
+  MP4 whenever the design changes.
+
+## Canva that updates by itself (optional, about 10 minutes, once)
+
+The app can check your Canva design every 30 minutes and download a fresh video when it
+changes. For that Canva needs a free "integration" made under your own account:
+
+1. Sign in to Canva with the account that has the design, and go to **canva.com/developers**.
+   Canva may first ask you to turn on two-step sign-in (a code from your phone); follow its steps.
+2. Under **Integrations** click **Create an integration**. Choose **Public** (Private is only
+   for Canva Enterprise). Name it, for example "Lobby Display", and accept Canva's terms. You
+   don't need to submit it for review: it works for your own account as it is.
+3. **Configuration**: copy the **Client ID** into the app's Canva page (first box). Click
+   **Generate secret** and copy it into the second box straight away: Canva shows it only once.
+4. **Scopes**: tick **Read** next to `design:meta` and next to `design:content`. Nothing else.
+5. **Authentication**: add this redirect URL exactly: `http://127.0.0.1:37845/canva/callback`
+6. In the app: paste the design's link, tick **Update automatically every 30 minutes**, click
+   **Save**, then **Connect to Canva…**. Sign in and click **Allow**.
+
+Lost the secret? Generate a new one in Canva, paste it in, Save and Connect again.
 
 ## Keep people out (optional)
 
